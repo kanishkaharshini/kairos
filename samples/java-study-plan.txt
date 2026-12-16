@@ -1,0 +1,32 @@
+Java Study Plan
+
+Day 1: Setup – JDK, IDE, first Hello World program
+Day 2: Variables, data types and type casting
+Day 3: Operators and expressions
+Day 4: Conditionals – if, else, switch
+Day 5: Loops – for, while, do-while, break, continue
+Day 6: Arrays and 2D arrays
+Day 7: Strings, StringBuilder and common String methods
+Day 8: Methods, parameters and method overloading
+Day 9: Classes and objects
+Day 10: Constructors and the this keyword
+Day 11: Encapsulation – access modifiers, getters and setters
+Day 12: Inheritance and the super keyword
+Day 13: Polymorphism – overriding and dynamic dispatch
+Day 14: Abstract classes and interfaces
+Day 15: static, final and packages
+Day 16: Exception handling – try, catch, finally, throw, throws
+Day 17: Custom exceptions
+Day 18: Wrapper classes, autoboxing and enums
+Day 19: Collections overview – List, ArrayList, LinkedList
+Day 20: Set, HashSet, TreeSet
+Day 21: Map, HashMap, TreeMap
+Day 22: Iterator, Comparable and Comparator
+Day 23: Generics
+Day 24: Lambda expressions and functional interfaces
+Day 25: Streams API – filter, map, reduce, collect
+Day 26: Optional and method references
+Day 27: File handling – reading and writing files
+Day 28: Multithreading – Thread, Runnable, synchronization
+Day 29: JDBC basics – connecting to a database
+Day 30: Mini project – console app using everything learned
